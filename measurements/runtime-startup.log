@@ -1,0 +1,58 @@
+0160:trace:loaddll:build_module Loaded L"C:\\Lab\\EXE\\LR1_3.exe" at 00400000: native
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernelbase.dll" at 7B000000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernel32.dll" at 7B600000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msvcrt.dll" at 65680000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\zlib1.dll" at 63080000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ucrtbase.dll" at 6AAC0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\sechost.dll" at 6BBC0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\advapi32.dll" at 69840000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\win32u.dll" at 64A80000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\gdi32.dll" at 6DA80000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\version.dll" at 66640000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\USER32.dll" at 68880000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\imm32.dll" at 67500000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\winsxs\\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.2600.2982_none_deadbeef\\COMCTL32.dll" at 67BC0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\winex11.drv" at 00FD0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\uxtheme.dll" at 70D80000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msacm32.dll" at 66080000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\rpcrt4.dll" at 01F20000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\combase.dll" at 684C0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ole32.dll" at 01A90000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WINMM.dll" at 6F240000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\compstui.dll" at 66FC0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WINSPOOL.DRV" at 64180000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shcore.dll" at 667C0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shlwapi.dll" at 02140000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shell32.dll" at 71400000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\comdlg32.dll" at 69040000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\OLEAUT32.dll" at 62500000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dnsapi.dll" at 6ECC0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\nsi.dll" at 6F6C0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\iphlpapi.dll" at 646C0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ws2_32.dll" at 643C0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WSOCK32.dll" at 69BC0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\MPR.dll" at 712C0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\SETUPAPI.dll" at 6AEC0000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\NETAPI32.dll" at 68E40000: builtin
+0160:trace:loaddll:build_module Loaded L"C:\\Program Files\\National Instruments\\Shared\\LabVIEW Run-Time\\7.1\\lvrt.dll" at 30000000: native
+0160:fixme:ole:CoInitializeSecurity 00000000, -1, 00000000, 00000000, 2, 2, 00000000, 0, 00000000 stub
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msimg32.dll" at 65340000: builtin
+0160:trace:loaddll:free_modref Unloaded module L"C:\\windows\\system32\\msimg32.dll" : builtin
+0160:err:ole:com_get_class_object class {7e985dee-3d20-11d2-a3ea-006008ca119a} not registered
+0160:err:ole:com_get_class_object no class object {7e985dee-3d20-11d2-a3ea-006008ca119a} could be created for context 0x1
+0160:err:module:import_dll Library mscoree.dll (which is needed by L"C:\\Program Files\\National Instruments\\Shared\\LabVIEW Run-Time\\7.1\\DNCompInfo.dll") not found
+0160:trace:loaddll:build_module Loaded L"C:\\Program Files\\National Instruments\\Shared\\LabVIEW Run-Time\\7.1\\lvanlys.dll" at 10000000: native
+0160:trace:loaddll:build_module Loaded L"C:\\Program Files\\National Instruments\\Shared\\MKL\\libguide40.dll" at 03DF0000: native
+0160:trace:loaddll:build_module Loaded L"C:\\Program Files\\National Instruments\\Shared\\MKL\\mkl_def.dll" at 04250000: native
+0160:trace:loaddll:build_module Loaded L"C:\\Program Files\\National Instruments\\Shared\\MKL\\mkl_lapack32.dll" at 044B0000: native
+0160:trace:loaddll:build_module Loaded L"C:\\Program Files\\National Instruments\\Shared\\MKL\\mkl_lapack64.dll" at 049D0000: native
+0160:fixme:imm:ImeSetActiveContext (0003006C, 1): stub
+0160:fixme:imm:ImmReleaseContext (00030056, 0003006C): stub
+0160:trace:loaddll:build_module Loaded L"C:\\Program Files\\National Instruments\\Shared\\LabVIEW Run-Time\\7.1\\mesa.dll" at 05920000: native
+0174:err:ole:com_get_class_object class {00024500-0000-0000-c000-000000000046} not registered
+0174:err:ole:com_get_class_object class {00024500-0000-0000-c000-000000000046} not registered
+0174:err:ole:create_server class {00024500-0000-0000-c000-000000000046} not registered
+0174:fixme:ole:com_get_class_object CLSCTX_REMOTE_SERVER not supported
+0174:err:ole:com_get_class_object no class object {00024500-0000-0000-c000-000000000046} could be created for context 0x17
+0160:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x4190419, 0000: semi-stub!
+0160:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\MSIMG32.dll" at 65340000: builtin

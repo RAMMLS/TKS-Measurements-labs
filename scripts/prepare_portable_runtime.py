@@ -1,6 +1,6 @@
 """Reconstruct original NI runtime files from the supplied MSI file tables.
 
-Run after extracting the MSI/CAB and exporting File, Component, Directory via msidb.
+Run after extracting the MSI/CAB. MSI layout tables are preserved in stand/runtime-layout.
 This does not modify the supplied laboratory executable.
 """
 from pathlib import Path
@@ -9,12 +9,11 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 EXTRACT = ROOT / '.runtime-extract'
-PREFIX = ROOT / '.wine'
-SHARED = PREFIX / 'drive_c/Program Files (x86)/National Instruments/Shared'
+SHARED = EXTRACT / 'ni-shared'
 RUNTIME = SHARED / 'LabVIEW Run-Time/7.1'
 
 def table(name):
-    lines = (EXTRACT / f'{name}.idt').read_text(encoding='cp1252').splitlines()
+    lines = (ROOT / 'stand/runtime-layout' / f'{name}.idt').read_text(encoding='cp1252').splitlines()
     return list(csv.DictReader([lines[0], *lines[3:]], delimiter='\t'))
 
 directories = {r['Directory']: r for r in table('Directory')}
@@ -44,13 +43,7 @@ for row in table('File'):
     dest_dir.mkdir(parents=True, exist_ok=True)
     dest = dest_dir / row['FileName'].split('|')[-1]
     shutil.copy2(source, dest)
-    copied.append(str(dest.relative_to(PREFIX)))
+    copied.append(str(dest.relative_to(SHARED)))
 
-shutil.copytree(ROOT / 'stand/Жданова/Lab', PREFIX / 'drive_c/Lab', dirs_exist_ok=True)
-residue = EXTRACT / 'failed-install-residue'
-residue.mkdir(exist_ok=True)
-for pattern in ('*.dll', '*.ocx', '*.tlb', '*.ttf'):
-    for source in ROOT.glob(pattern):
-        shutil.move(source, residue / source.name)
 print(f'Copied {len(copied)} original runtime files to {SHARED}')
 (ROOT / 'validation/portable-runtime-files.txt').write_text('\n'.join(copied) + '\n')

@@ -2,8 +2,13 @@
 .container-state/
 .runtime-extract/
 .python-extra/
+.full-vm/
 node_modules/
+node_modules
 __pycache__/
 .DS_Store
 validation/template-render/
 validation/template-contact.png
+validation/report-render/
+validation/journal-roundtrip/
+validation/journal-legacy/

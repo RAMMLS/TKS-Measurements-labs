@@ -1,0 +1,6 @@
+# Preserve byte-exact source exports and original installer tables/logs.
+measurements/**/*.dat -text -whitespace
+stand/runtime-layout/*.idt -text -whitespace
+*.log -text -whitespace
+sources/** -text -whitespace
+stand/Жданова/** -text -whitespace

@@ -1,0 +1,182 @@
+[
+  {
+    "series": 1,
+    "cell": "B9",
+    "actual": 128,
+    "expected": 128
+  },
+  {
+    "series": 1,
+    "cell": "B10",
+    "actual": 1.9841,
+    "expected": 1.9841
+  },
+  {
+    "series": 1,
+    "cell": "B11",
+    "actual": 0.2004,
+    "expected": 0.2004
+  },
+  {
+    "series": 1,
+    "cell": "B12",
+    "actual": 0.017713024868723014,
+    "expected": 0.017713024868723014
+  },
+  {
+    "series": 1,
+    "cell": "B18",
+    "actual": 12.591587243743978,
+    "expected": 12.5916
+  },
+  {
+    "series": 1,
+    "cell": "B20",
+    "actual": 1.9788194602231874,
+    "expected": 1.9788195347028539
+  },
+  {
+    "series": 1,
+    "cell": "B21",
+    "actual": 0.03505087830964637,
+    "expected": 0.03505087962890655
+  },
+  {
+    "series": 1,
+    "cell": "B22",
+    "actual": 0.04572400800000001,
+    "expected": 0.04572400800000001
+  },
+  {
+    "series": 1,
+    "cell": "B23",
+    "actual": 2.5813777341180004,
+    "expected": 2.5813777341180004
+  },
+  {
+    "series": 1,
+    "cell": "B24",
+    "actual": 0.05776137399645963,
+    "expected": 0.05776137493985038
+  },
+  {
+    "series": 2,
+    "cell": "B9",
+    "actual": 100,
+    "expected": 100
+  },
+  {
+    "series": 2,
+    "cell": "B10",
+    "actual": 29.9916,
+    "expected": 29.9916
+  },
+  {
+    "series": 2,
+    "cell": "B11",
+    "actual": 0.1731,
+    "expected": 0.1731
+  },
+  {
+    "series": 2,
+    "cell": "B12",
+    "actual": 0.01731,
+    "expected": 0.01731
+  },
+  {
+    "series": 2,
+    "cell": "B18",
+    "actual": 12.591587243743978,
+    "expected": 12.5916
+  },
+  {
+    "series": 2,
+    "cell": "B20",
+    "actual": 1.9842169002535168,
+    "expected": 1.9842169515864172
+  },
+  {
+    "series": 2,
+    "cell": "B21",
+    "actual": 0.034346794543388376,
+    "expected": 0.03434679543196088
+  },
+  {
+    "series": 2,
+    "cell": "B22",
+    "actual": 0.07037060800000002,
+    "expected": 0.07037060800000002
+  },
+  {
+    "series": 2,
+    "cell": "B23",
+    "actual": 4.065315309069903,
+    "expected": 4.065315309069903
+  },
+  {
+    "series": 2,
+    "cell": "B24",
+    "actual": 0.07874330696601549,
+    "expected": 0.07874330763418655
+  },
+  {
+    "series": 3,
+    "cell": "B9",
+    "actual": 60,
+    "expected": 60
+  },
+  {
+    "series": 3,
+    "cell": "B10",
+    "actual": 16.5437,
+    "expected": 16.5437
+  },
+  {
+    "series": 3,
+    "cell": "B11",
+    "actual": 0.0656,
+    "expected": 0.0656
+  },
+  {
+    "series": 3,
+    "cell": "B12",
+    "actual": 0.008468923583706885,
+    "expected": 0.008468923583706885
+  },
+  {
+    "series": 3,
+    "cell": "B18",
+    "actual": 9.487729036781156,
+    "expected": 9.4877
+  },
+  {
+    "series": 3,
+    "cell": "B20",
+    "actual": 2.0009953175019284,
+    "expected": 2.000995378088267
+  },
+  {
+    "series": 3,
+    "cell": "B21",
+    "actual": 0.01694627643527913,
+    "expected": 0.016946276948380197
+  },
+  {
+    "series": 3,
+    "cell": "B22",
+    "actual": 0.05853645600000001,
+    "expected": 0.05853645600000001
+  },
+  {
+    "series": 3,
+    "cell": "B23",
+    "actual": 6.9119121717683925,
+    "expected": 6.9119121717683925
+  },
+  {
+    "series": 3,
+    "cell": "B24",
+    "actual": 0.061378912587709444,
+    "expected": 0.061378913004938446
+  }
+]

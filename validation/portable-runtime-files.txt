@@ -1,152 +1,152 @@
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/Errors/English/LabVIEW-errors.txt
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/Errors/English/Measure-errors.txt
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/Errors/English/NI-Reports-errors.txt
-drive_c/Program Files (x86)/National Instruments/Shared/Mesa/mesa.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/lvpng.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/vidialogs.rsc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/lvapp.rsc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/meter_h.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/errors/English/LabVIEW-errors.txt
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/slidet.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/slider_t.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/frame_i.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/box_inc.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/toggle_su.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/toggle_s.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/box_incp.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/pb_l.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/therm_e.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/pro_bar.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/mesa.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/toggle_b.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/lvjpeg.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/slider_f.3ds
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/script/hiqscript.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/attank.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/meter_f.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/rectvalve.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/arrow.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/errors/English/Measure-errors.txt
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/meter_g.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/DNCompInfo.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/boxshadow.3ds
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/slider_b.3ds
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/rockerr.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/slideh.3ds
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/gauge_f.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/bowvalve.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/rockerl.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/tab.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/tank.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/slider_d.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/knob_d.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/pro_bar_in.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/inc.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/pb_h.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/frame_o.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/lvrt.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/tb_h_in.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/pb_d.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/therm_h.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/errors/English/NI-Reports-errors.txt
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/knob_t.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/knob_h.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/rocker.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/lvanlys.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/slided.3ds
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/script/matscript.dll
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/squreled.3ds
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/models/tb_h.ptc
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/DNDomain.dll
-drive_c/Program Files (x86)/National Instruments/Shared/NIUninstaller/nipie2.exe
-drive_c/Program Files (x86)/National Instruments/Shared/NIUninstaller/uninst.exe
-drive_c/Program Files (x86)/National Instruments/Shared/icu/icudt24l.dll
-drive_c/Program Files (x86)/National Instruments/Shared/icu/icuuc24.dll
-drive_c/Program Files (x86)/National Instruments/Shared/NICONTDT.dll
-drive_c/Program Files (x86)/National Instruments/Shared/nicont.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/hBrowXr.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/DataModels/USI/1_0/usi_1_0.xsd
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/Cit43drv.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/Cit43drv.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/CitadelDL.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/CitadelDL.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/dacasr.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/DaPluMa.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/DiaDriv.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/gfsaop3.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/gfsaop3.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/GfSFSI.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/GfSFSI.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/gfsods.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/GUSI.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/hdf5dll.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/iBrowXr.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/RWUXThemeSU.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/SQLDriv.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/SQLDriv.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/STreer.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/Uds.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/UDSA.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/usi.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/usiPluginTDM.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/xerces-c_2_2_0.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/xmldom.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/uspLVM.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/uspLVM.uri
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/uspCSV.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/uspCSV.uri
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/uspEasy.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/GfSOds.ini
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/Sources.ini
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/usiGui.chm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/DataModels/USI/TDM/1_0/USI_TDM_1_0.xml
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/usiConfiguration.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/AopMap.ini
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/nicitusi.ocx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/examples.uri
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/nicitusi.dll
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/USICopyrights.chm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/citcreate.exe
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/cit5-simple/stridm.cdin
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/trnm.shm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Bin/usiReg.exe
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Sql/simple.mdb
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/Aleack00000.adx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/AleIdx00000.adx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/Aleset00000.adx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/areas.dat
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/mdx.mdx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/tdb.tdb
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/tdx.tdx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/thd00001.thd
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel4/cit4-simple/Ale00000.ale
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/cit5-simple/ix00000001.cdib
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/cit5-simple/nodetree.elog
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/cit5-simple/nodetree.elog.ckpt1
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/cit5-simple/nodetree.elog.cpct
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/cit5-simple/pid.cdih
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/Citadel5/cit5-simple/cx00000001.cdpg
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/blobs.idx
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/cdt00001.cdt
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/pidm.shm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/ptm.shm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/stridm.shm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/strtm.shm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/tridm.shm
-drive_c/Program Files (x86)/National Instruments/Shared/USI/Examples/VI Logger/VILOGGER1/blobs.dat
-drive_c/Program Files (x86)/National Instruments/Shared/MKL/libguide40.dll
-drive_c/Program Files (x86)/National Instruments/Shared/MKL/mkl_def.dll
-drive_c/Program Files (x86)/National Instruments/Shared/MKL/mkl_lapack32.dll
-drive_c/Program Files (x86)/National Instruments/Shared/MKL/mkl_lapack64.dll
-drive_c/Program Files (x86)/National Instruments/Shared/MKL/mkl_p3.dll
-drive_c/Program Files (x86)/National Instruments/Shared/MKL/mkl_p4.dll
-drive_c/Program Files (x86)/National Instruments/Shared/NI-Reports/NiReports.dll
-drive_c/Program Files (x86)/National Instruments/Shared/MAX/Software/NI-USI.ico
-drive_c/Program Files (x86)/National Instruments/Shared/MAX/Software/NI-USI.xml
-drive_c/Program Files (x86)/National Instruments/Shared/MeasurementStudio/Help/current.ver
-drive_c/Program Files (x86)/National Instruments/Shared/MeasurementStudio/Help/MStudioActiveX.chm
-drive_c/Program Files (x86)/National Instruments/Shared/MeasurementStudio/Help/cw3dgrph.ver
-drive_c/Program Files (x86)/National Instruments/Shared/MeasurementStudio/Help/cw3dgrph.chm
-drive_c/Program Files (x86)/National Instruments/Shared/MeasurementStudio/Help/cw3dgrph.hlp
-drive_c/Program Files (x86)/National Instruments/Shared/MeasurementStudio/Help/NIVC3dgraph.chm
-drive_c/Program Files (x86)/National Instruments/Shared/LabVIEW Run-Time/7.1/Errors/English/Analysis-errors.txt
+LabVIEW Run-Time/7.1/Errors/English/LabVIEW-errors.txt
+LabVIEW Run-Time/7.1/Errors/English/Measure-errors.txt
+LabVIEW Run-Time/7.1/Errors/English/NI-Reports-errors.txt
+Mesa/mesa.dll
+LabVIEW Run-Time/7.1/lvpng.dll
+LabVIEW Run-Time/7.1/vidialogs.rsc
+LabVIEW Run-Time/7.1/lvapp.rsc
+LabVIEW Run-Time/7.1/models/meter_h.ptc
+LabVIEW Run-Time/7.1/errors/English/LabVIEW-errors.txt
+LabVIEW Run-Time/7.1/models/slidet.ptc
+LabVIEW Run-Time/7.1/models/slider_t.ptc
+LabVIEW Run-Time/7.1/models/frame_i.ptc
+LabVIEW Run-Time/7.1/models/box_inc.ptc
+LabVIEW Run-Time/7.1/models/toggle_su.ptc
+LabVIEW Run-Time/7.1/models/toggle_s.ptc
+LabVIEW Run-Time/7.1/models/box_incp.ptc
+LabVIEW Run-Time/7.1/models/pb_l.ptc
+LabVIEW Run-Time/7.1/models/therm_e.ptc
+LabVIEW Run-Time/7.1/models/pro_bar.ptc
+LabVIEW Run-Time/7.1/mesa.dll
+LabVIEW Run-Time/7.1/models/toggle_b.ptc
+LabVIEW Run-Time/7.1/lvjpeg.dll
+LabVIEW Run-Time/7.1/models/slider_f.3ds
+LabVIEW Run-Time/7.1/script/hiqscript.dll
+LabVIEW Run-Time/7.1/models/attank.ptc
+LabVIEW Run-Time/7.1/models/meter_f.ptc
+LabVIEW Run-Time/7.1/models/rectvalve.ptc
+LabVIEW Run-Time/7.1/models/arrow.ptc
+LabVIEW Run-Time/7.1/errors/English/Measure-errors.txt
+LabVIEW Run-Time/7.1/models/meter_g.ptc
+LabVIEW Run-Time/7.1/DNCompInfo.dll
+LabVIEW Run-Time/7.1/models/boxshadow.3ds
+LabVIEW Run-Time/7.1/models/slider_b.3ds
+LabVIEW Run-Time/7.1/models/rockerr.ptc
+LabVIEW Run-Time/7.1/models/slideh.3ds
+LabVIEW Run-Time/7.1/models/gauge_f.ptc
+LabVIEW Run-Time/7.1/models/bowvalve.ptc
+LabVIEW Run-Time/7.1/models/rockerl.ptc
+LabVIEW Run-Time/7.1/models/tab.ptc
+LabVIEW Run-Time/7.1/models/tank.ptc
+LabVIEW Run-Time/7.1/models/slider_d.ptc
+LabVIEW Run-Time/7.1/models/knob_d.ptc
+LabVIEW Run-Time/7.1/models/pro_bar_in.ptc
+LabVIEW Run-Time/7.1/models/inc.ptc
+LabVIEW Run-Time/7.1/models/pb_h.ptc
+LabVIEW Run-Time/7.1/models/frame_o.ptc
+LabVIEW Run-Time/7.1/lvrt.dll
+LabVIEW Run-Time/7.1/models/tb_h_in.ptc
+LabVIEW Run-Time/7.1/models/pb_d.ptc
+LabVIEW Run-Time/7.1/models/therm_h.ptc
+LabVIEW Run-Time/7.1/errors/English/NI-Reports-errors.txt
+LabVIEW Run-Time/7.1/models/knob_t.ptc
+LabVIEW Run-Time/7.1/models/knob_h.ptc
+LabVIEW Run-Time/7.1/models/rocker.ptc
+LabVIEW Run-Time/7.1/lvanlys.dll
+LabVIEW Run-Time/7.1/models/slided.3ds
+LabVIEW Run-Time/7.1/script/matscript.dll
+LabVIEW Run-Time/7.1/models/squreled.3ds
+LabVIEW Run-Time/7.1/models/tb_h.ptc
+LabVIEW Run-Time/7.1/DNDomain.dll
+NIUninstaller/nipie2.exe
+NIUninstaller/uninst.exe
+icu/icudt24l.dll
+icu/icuuc24.dll
+NICONTDT.dll
+nicont.dll
+USI/Bin/hBrowXr.ocx
+USI/DataModels/USI/1_0/usi_1_0.xsd
+USI/Bin/Cit43drv.dll
+USI/Bin/Cit43drv.ocx
+USI/Bin/CitadelDL.dll
+USI/Bin/CitadelDL.ocx
+USI/Bin/dacasr.dll
+USI/Bin/DaPluMa.dll
+USI/Bin/DiaDriv.dll
+USI/Bin/gfsaop3.dll
+USI/Bin/gfsaop3.ocx
+USI/Bin/GfSFSI.dll
+USI/Bin/GfSFSI.ocx
+USI/Bin/gfsods.dll
+USI/Bin/GUSI.ocx
+USI/Bin/hdf5dll.dll
+USI/Bin/iBrowXr.ocx
+USI/Bin/RWUXThemeSU.dll
+USI/Bin/SQLDriv.dll
+USI/Bin/SQLDriv.ocx
+USI/Bin/STreer.ocx
+USI/Bin/Uds.dll
+USI/Bin/UDSA.dll
+USI/Bin/usi.dll
+USI/Bin/usiPluginTDM.dll
+USI/Bin/xerces-c_2_2_0.dll
+USI/Bin/xmldom.dll
+USI/Bin/uspLVM.dll
+USI/Bin/uspLVM.uri
+USI/Bin/uspCSV.dll
+USI/Bin/uspCSV.uri
+USI/Bin/uspEasy.dll
+USI/Bin/GfSOds.ini
+USI/Bin/Sources.ini
+USI/Bin/usiGui.chm
+USI/DataModels/USI/TDM/1_0/USI_TDM_1_0.xml
+USI/Bin/usiConfiguration.dll
+USI/Bin/AopMap.ini
+USI/Bin/nicitusi.ocx
+USI/Examples/examples.uri
+USI/Bin/nicitusi.dll
+USI/Bin/USICopyrights.chm
+USI/Examples/Citadel5/citcreate.exe
+USI/Examples/Citadel5/cit5-simple/stridm.cdin
+USI/Examples/VI Logger/VILOGGER1/trnm.shm
+USI/Bin/usiReg.exe
+USI/Examples/Sql/simple.mdb
+USI/Examples/Citadel4/cit4-simple/Aleack00000.adx
+USI/Examples/Citadel4/cit4-simple/AleIdx00000.adx
+USI/Examples/Citadel4/cit4-simple/Aleset00000.adx
+USI/Examples/Citadel4/cit4-simple/areas.dat
+USI/Examples/Citadel4/cit4-simple/mdx.mdx
+USI/Examples/Citadel4/cit4-simple/tdb.tdb
+USI/Examples/Citadel4/cit4-simple/tdx.tdx
+USI/Examples/Citadel4/cit4-simple/thd00001.thd
+USI/Examples/Citadel4/cit4-simple/Ale00000.ale
+USI/Examples/Citadel5/cit5-simple/ix00000001.cdib
+USI/Examples/Citadel5/cit5-simple/nodetree.elog
+USI/Examples/Citadel5/cit5-simple/nodetree.elog.ckpt1
+USI/Examples/Citadel5/cit5-simple/nodetree.elog.cpct
+USI/Examples/Citadel5/cit5-simple/pid.cdih
+USI/Examples/Citadel5/cit5-simple/cx00000001.cdpg
+USI/Examples/VI Logger/VILOGGER1/blobs.idx
+USI/Examples/VI Logger/VILOGGER1/cdt00001.cdt
+USI/Examples/VI Logger/VILOGGER1/pidm.shm
+USI/Examples/VI Logger/VILOGGER1/ptm.shm
+USI/Examples/VI Logger/VILOGGER1/stridm.shm
+USI/Examples/VI Logger/VILOGGER1/strtm.shm
+USI/Examples/VI Logger/VILOGGER1/tridm.shm
+USI/Examples/VI Logger/VILOGGER1/blobs.dat
+MKL/libguide40.dll
+MKL/mkl_def.dll
+MKL/mkl_lapack32.dll
+MKL/mkl_lapack64.dll
+MKL/mkl_p3.dll
+MKL/mkl_p4.dll
+NI-Reports/NiReports.dll
+MAX/Software/NI-USI.ico
+MAX/Software/NI-USI.xml
+MeasurementStudio/Help/current.ver
+MeasurementStudio/Help/MStudioActiveX.chm
+MeasurementStudio/Help/cw3dgrph.ver
+MeasurementStudio/Help/cw3dgrph.chm
+MeasurementStudio/Help/cw3dgrph.hlp
+MeasurementStudio/Help/NIVC3dgraph.chm
+LabVIEW Run-Time/7.1/Errors/English/Analysis-errors.txt

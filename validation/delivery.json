@@ -1,0 +1,24 @@
+{
+  "date": "2026-09-14",
+  "drive_folder": "https://drive.google.com/drive/folders/19ul6eKFGvp0cZEv6PuTl8St6NqRbFIYK",
+  "status": "uploaded",
+  "verification": "Safari Drive UI reported Загружены 4 файла; all four exact filenames and nonzero sizes visible in target folder. Remote byte hashes not retrieved.",
+  "files": {
+    "Лаба 2 Шакиров.docx": {
+      "bytes": 9207796,
+      "sha256": "f9604430a81235dc4dbb8b8be8da76bc76396aa94f542571b1562ea75f3e38de"
+    },
+    "Лабораторный журнал 1.3.xlsx": {
+      "bytes": 31839,
+      "sha256": "b705854e46a7d9774044f1b15b4dd01b96fdeedb5282d8b53bb10b94be546d53"
+    },
+    "Лаба 2 Шакиров.pdf": {
+      "bytes": 810586,
+      "sha256": "1bf21944a52efea819f4bf13a372e0b11a3c443948f16b17d71732f689ea3d58"
+    },
+    "Лабораторный журнал 1.3.xls": {
+      "bytes": 55296,
+      "sha256": "4e6b089f9113a150f1c3c54495032a2fd3f93c90792c6d7fab9a88f9a36a2258"
+    }
+  }
+}

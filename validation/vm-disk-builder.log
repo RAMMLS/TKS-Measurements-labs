@@ -1,0 +1,10 @@
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/APKINDEX.tar.gz
+(1/6) Installing libeconf (0.6.3-r0)
+(2/6) Installing libblkid (2.41.6-r1)
+(3/6) Installing libcom_err (1.47.2-r2)
+(4/6) Installing e2fsprogs-libs (1.47.2-r2)
+(5/6) Installing libuuid (2.41.6-r1)
+(6/6) Installing e2fsprogs (1.47.2-r2)
+Executing busybox-1.37.0-r20.trigger
+OK: 9 MiB in 22 packages
