@@ -1,0 +1,14 @@
+{
+  "sources/Методичка_МИРЭА.pdf": {
+    "bytes": 7171998,
+    "sha256": "f9e6385bcd367a06b3963614af202523f594e3ca0462ee38d2714d91f230fb9e"
+  },
+  "sources/Лаба 1 Шакиров.docx": {
+    "bytes": 8933576,
+    "sha256": "9b8c816abc1ec9bd10af6a9d8e0c60e0d8d447f94641e31c4ba984dc9c81aefe"
+  },
+  "sources/Жданова.rar": {
+    "bytes": 42792475,
+    "sha256": "6172ec50be89860510863bef2a040037e9b310a75c24d62ce8de8ce3a6395581"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "arithmetic verification on analytic integers 1..60",
+  "experimental": false,
+  "passed": [
+    "count",
+    "mean",
+    "unbiased_sd",
+    "standard_error",
+    "student_quantile",
+    "systematic_bound",
+    "histogram_count"
+  ],
+  "not_verified": [
+    "agreement with actual LR1_3 export",
+    "stand binning conventions",
+    "actual instrument settings",
+    "measured results"
+  ]
+}

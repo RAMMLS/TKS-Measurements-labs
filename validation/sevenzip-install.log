@@ -1,0 +1,70 @@
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Auto-updated Homebrew!
+==> Updated Homebrew from 6.0.21 (e103b3936e) to 7.0.1 (66413cbc74).
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+agent-manager: Terminal UI to manage AI coding-agent tmux sessions
+cargo-mutants: Inject bugs and see if your tests catch them
+fdk-aac: Standalone library of the Fraunhofer FDK AAC code from Android
+fdk-aac-encoder: Command-line encoder frontend for libfdk-aac
+kpt: Toolchain for composing, customizing, and deploying Kubernetes packages
+tunnelite: Secure tunneling to local applications
+==> New Casks
+agentide: IDE for agent-based development
+audacity@3: Multi-track audio editor and recorder
+calyx: Terminal for running and supervising coding agents
+capsomnia: Utility that keeps your computer awake with the lid closed
+doubaoime: Chinese input method with voice input and intelligent suggestions
+easymac-cleaner: Cleaning, privacy, and system optimisation utility
+flick: Radial command wheel triggered by holding a key and flicking the mouse
+font-clarity-city
+font-google-sans-flex
+font-isometra
+font-kripa
+font-libre-caslon-condensed
+font-nebula-sans
+font-pyeojin-gothic
+font-tiny5-duo
+gamemaker@beta: Complete development tool for making 2D games
+ghostex: Workspace for running and reviewing multiple CLI coding agents
+homebrew-app: Homebrew's official GUI
+langdock: Platform for AI Adoption
+mangodisk: Disk cleaner and storage analyser
+minmaxcal: Minimal menu bar calendar, maximal full-screen notifications
+network-weather: Network diagnostics tool
+nuphyio: Keyboard configurator for NuPhy devices
+ollama-binary: Get up and running with large language models locally
+omniwm: Tiling window manager
+open-science: AI research workbench with scientific agents and notebooks
+picmal: Converts and compresses images, video, audio and PDFs locally
+privacynotes: End-to-end encrypted notes, tasks, files, journal, passwords and bookmark sync
+psysonic: Desktop client for Navidrome and other Subsonic-compatible servers
+relay: Menu bar app for building LLM prompts from files, clipboard and voice notes
+stockbit: Indonesian stock trading and analysis platform
+sxitch: Tree-based app switcher
+tabularis@nightly: Lightweight database management tool
+terminal-browser: Terminal-based web browser
+tungsten-edge: Window-oriented taskbar that replaces the Dock
+vernier-graphical-analysis: Instrument data analysis tool
+workbuddy-ai: AI agent for everyday office work
+workbuddy-cn: AI agent for everyday office work
+wsl-manager: Manage native Linux VMs and remote WSL distros
+zentty: Terminal for agent-driven development
+
+You have 27 outdated formulae and 3 outdated casks installed.
+
+
+The 7.0.0 release notes are available on the Homebrew Blog:
+  https://brew.sh/blog/7.0.0
+The 7.0.1 changelog can be found at:
+  https://github.com/Homebrew/brew/releases/tag/7.0.1
+==> Downloading bottle manifests
+✔︎ Bottle Manifest sevenzip (26.03)
+==> Fetching downloads for: sevenzip
+==> Would install 1 formula:
+sevenzip
+✔︎ Bottle sevenzip (26.03)
+==> Pouring sevenzip--26.03.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/sevenzip/26.03: 6 files, 4.5MB

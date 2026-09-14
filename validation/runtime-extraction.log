@@ -1,0 +1,63 @@
+
+7-Zip (z) 26.03 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-09-03
+ 64-bit arm_v:8.5-A locale=C.UTF-8 Threads:8 OPEN_MAX:1048575, ASM
+
+Scanning the drive for archives:
+1 file, 34358624 bytes (33 MiB)
+
+Extracting archive: stand/Жданова/LVRunTimeEng71.exe
+--
+Path = stand/Жданова/LVRunTimeEng71.exe
+Type = PE
+Physical Size = 34358624
+CPU = x86
+Characteristics = Executable 32-bit NoRelocs NoLineNums NoLocalSyms
+Created = 2003-05-09 22:08:29
+Headers Size = 4096
+Checksum = 34397941
+Name = setup.exe
+Image Size = 34357248
+Section Alignment = 4096
+File Alignment = 4096
+Code Size = 36864
+Initialized Data Size = 34312192
+Uninitialized Data Size = 0
+Linker Version = 6.0
+OS Version = 4.0
+Image Version = 0.0
+Subsystem Version = 4.0
+Subsystem = Windows GUI
+Stack Reserve = 1048576
+Stack Commit = 4096
+Heap Reserve = 1048576
+Heap Commit = 4096
+Virtual Address = 0x400000
+Comment = 
+{
+FileVersion: 1.1.0.0
+ProductVersion: 1.0.0.0
+ProductVersion: 
+Comments: 
+CompanyName: National Instruments
+FileDescription: MSI Installer Bootstrapper
+InternalName: MSILauncher-39221810-ac36-11d4-8133-0050da5a2c97
+LegalCopyright: Copyright © 2000
+LegalTrademarks: 
+OriginalFilename: setup.exe
+PrivateBuild: 
+ProductName: 
+SpecialBuild: 
+Data Directories: 16
+{
+index=1 name=IMPORT VA=0xA7AC Size=100
+index=2 name=RESOURCE VA=0x11000 Size=34284608
+index=4 name=SECURITY VA=0x20C3000 Size=5472
+index=12 name=IAT VA=0xA000 Size=452
+}
+}
+
+Everything is Ok
+
+Files: 49
+Size:       34347174
+Compressed: 34358624

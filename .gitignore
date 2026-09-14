@@ -1,0 +1,9 @@
+.wine*/
+.container-state/
+.runtime-extract/
+.python-extra/
+node_modules/
+__pycache__/
+.DS_Store
+validation/template-render/
+validation/template-contact.png

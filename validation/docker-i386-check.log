@@ -1,0 +1,9 @@
+Unable to find image 'i386/debian:bookworm-slim' locally
+bookworm-slim: Pulling from i386/debian
+916fb2037672: Pulling fs layer
+329b31f2471d: Download complete
+916fb2037672: Download complete
+916fb2037672: Pull complete
+Digest: sha256:75efd55b326373cf69989912388c0d50c5390638af7378d2fedc3aeb9d100e46
+Status: Downloaded newer image for i386/debian:bookworm-slim
+i686

@@ -1,0 +1,66 @@
+#0 building with "colima" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 595B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/i386/debian:bookworm-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/i386/debian:bookworm-slim@sha256:75efd55b326373cf69989912388c0d50c5390638af7378d2fedc3aeb9d100e46
+#4 resolve docker.io/i386/debian:bookworm-slim@sha256:75efd55b326373cf69989912388c0d50c5390638af7378d2fedc3aeb9d100e46 done
+#4 DONE 0.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends     wine wine32 xvfb x11vnc fluxbox novnc websockify xfonts-base fonts-liberation     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/3] RUN apt-get update && apt-get install -y --no-install-recommends locales     && localedef -i ru_RU -f UTF-8 ru_RU.UTF-8     && rm -rf /var/lib/apt/lists/*
+#6 0.585 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#6 0.743 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#6 0.791 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#6 1.374 Get:4 http://deb.debian.org/debian bookworm/main i386 Packages [8682 kB]
+#6 3.569 Get:5 http://deb.debian.org/debian bookworm-updates/main i386 Packages [6924 B]
+#6 3.584 Get:6 http://deb.debian.org/debian-security bookworm-security/main i386 Packages [328 kB]
+#6 5.887 Fetched 9258 kB in 6s (1642 kB/s)
+#6 5.887 Reading package lists...
+#6 7.938 Reading package lists...
+#6 9.900 Building dependency tree...
+#6 10.22 Reading state information...
+#6 10.47 The following additional packages will be installed:
+#6 10.47   libc-l10n
+#6 10.54 The following NEW packages will be installed:
+#6 10.55   libc-l10n locales
+#6 10.75 0 upgraded, 2 newly installed, 0 to remove and 1 not upgraded.
+#6 10.75 Need to get 4583 kB of archives.
+#6 10.75 After this operation, 20.7 MB of additional disk space will be used.
+#6 10.75 Get:1 http://deb.debian.org/debian bookworm/main i386 libc-l10n all 2.36-9+deb12u14 [676 kB]
+#6 11.03 Get:2 http://deb.debian.org/debian bookworm/main i386 locales all 2.36-9+deb12u14 [3906 kB]
+#6 12.31 debconf: delaying package configuration, since apt-utils is not installed
+#6 12.38 Fetched 4583 kB in 1s (3821 kB/s)
+#6 12.48 Selecting previously unselected package libc-l10n.
+#6 12.48 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 20938 files and directories currently installed.)
+#6 12.52 Preparing to unpack .../libc-l10n_2.36-9+deb12u14_all.deb ...
+#6 12.52 Unpacking libc-l10n (2.36-9+deb12u14) ...
+#6 12.78 Selecting previously unselected package locales.
+#6 12.78 Preparing to unpack .../locales_2.36-9+deb12u14_all.deb ...
+#6 12.78 Unpacking locales (2.36-9+deb12u14) ...
+#6 13.74 Setting up libc-l10n (2.36-9+deb12u14) ...
+#6 13.74 Setting up locales (2.36-9+deb12u14) ...
+#6 23.15 Generating locales (this might take a while)...
+#6 23.16 Generation complete.
+#6 DONE 27.2s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 0.5s done
+#7 exporting manifest sha256:10499bb862c7e206cd7b63805a969c47e519cac8c7b6169541466e0224678df9
+#7 exporting manifest sha256:10499bb862c7e206cd7b63805a969c47e519cac8c7b6169541466e0224678df9 done
+#7 exporting config sha256:5260321acc949164005fb42922a98a20a9eb2b8b9c0c4d59a31c1a44f1fc3d4e done
+#7 exporting attestation manifest sha256:42569fa2e1c39d15952f447be5ea836898b6d41b6a70b2eb15b5c4d99642f940 done
+#7 exporting manifest list sha256:047ab68080c9dd994341e402c0eb6bf1cb0089d8b8f79fc83b3bf9e3bb39cad0 done
+#7 naming to docker.io/library/tks-labview71:local done
+#7 DONE 0.5s

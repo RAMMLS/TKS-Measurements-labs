@@ -1,0 +1,847 @@
+{
+  "source_sha256": "9b8c816abc1ec9bd10af6a9d8e0c60e0d8d447f94641e31c4ba984dc9c81aefe",
+  "parts": {
+    "word/numbering.xml": {
+      "bytes": 3698,
+      "sha256": "afcd99bbf6a1a0c31b09feeae82d5c6e2b45c885a39cf4d1bfdcb91280c3bfcd",
+      "role": "preserve"
+    },
+    "word/settings.xml": {
+      "bytes": 2152,
+      "sha256": "26f2853fde05b88d4b0a9da0bb016d56a896901f60c9272dddf33c3f3fa61e4a",
+      "role": "preserve"
+    },
+    "word/fontTable.xml": {
+      "bytes": 1779,
+      "sha256": "4a404d0cf9391175f5743e6b8790d2737dffdfc59a4a2d943aabcc1ef4387c08",
+      "role": "preserve"
+    },
+    "word/styles.xml": {
+      "bytes": 7546,
+      "sha256": "452355e1a76f25b38a744972f885a00b9b4120f1dca379f80e92b7b86aec48a3",
+      "role": "preserve"
+    },
+    "word/document.xml": {
+      "bytes": 331687,
+      "sha256": "ee273cb74e9012a65455fc78b2b93852c20e3cb5a77c0d1da761675169c3cd38",
+      "role": "editable"
+    },
+    "word/_rels/document.xml.rels": {
+      "bytes": 3613,
+      "sha256": "1502ee4cd11d3fa072e2908305276cbd810c1572bf2601d0099439f8855f4846",
+      "role": "preserve"
+    },
+    "_rels/.rels": {
+      "bytes": 298,
+      "sha256": "1cc87395d4a229f21c23af406724de12dd9454071925f983e4b648a7b2be8cc5",
+      "role": "preserve"
+    },
+    "word/media/image18.png": {
+      "bytes": 1148,
+      "sha256": "f75adab96b10ae431c060bab69a6e5195393b8d8e4c8343a81858304bc732b52",
+      "role": "preserve"
+    },
+    "word/theme/theme1.xml": {
+      "bytes": 7643,
+      "sha256": "b2295d3198893d2c03f5e584c749a15751b798aefdcd9bee2889f13903d68cb2",
+      "role": "preserve"
+    },
+    "word/media/image1.png": {
+      "bytes": 1111,
+      "sha256": "de9274ae735f80ecf7e3a9c71b91dbd707de270f43de503503a3cfbefc5d69e8",
+      "role": "preserve"
+    },
+    "word/media/image15.png": {
+      "bytes": 3352,
+      "sha256": "37f8335a1c1e50e9b5ec3080c7b14cac4bb288f793caa648f003e4c61fc751ea",
+      "role": "preserve"
+    },
+    "word/media/image4.png": {
+      "bytes": 615,
+      "sha256": "a548e91888627747b127ec25b1e66dbd47f77a9b2811ff0b3f956bc706914a73",
+      "role": "preserve"
+    },
+    "word/media/image6.png": {
+      "bytes": 39883,
+      "sha256": "354fb9e0ced867b941082d206de03ba71d6b7733b074934b2200552e70f4e313",
+      "role": "preserve"
+    },
+    "word/media/image8.png": {
+      "bytes": 8129,
+      "sha256": "a6bdf2805e6eac1a1edcfc0701b0a4704b9f72a4873c562116d836d0a66c0db1",
+      "role": "preserve"
+    },
+    "word/media/image13.png": {
+      "bytes": 741,
+      "sha256": "3aceb871e17e2d6972f14d5c0853ccb2cf1f409658d4f84e447e596d55b6a4dc",
+      "role": "preserve"
+    },
+    "word/media/image11.png": {
+      "bytes": 1593694,
+      "sha256": "34b8788476991537a4831e6073d4d0a22967af138d87645d401e4bf58427aa33",
+      "role": "preserve"
+    },
+    "word/media/image2.png": {
+      "bytes": 2075,
+      "sha256": "8767854d9335e098d6d84e26400e1905c45a4eae78739313ce36550b02f9fb93",
+      "role": "preserve"
+    },
+    "word/media/image17.png": {
+      "bytes": 1634354,
+      "sha256": "5a46d930cba98ac524dbce47bffde363f144ef317f6586de322d181c97a2fe31",
+      "role": "preserve"
+    },
+    "word/media/image19.png": {
+      "bytes": 3252,
+      "sha256": "31dc96691ebd2ebd2e16a0a1f766e768882f67fefb10d40843d8699b3db015b8",
+      "role": "preserve"
+    },
+    "word/media/image20.png": {
+      "bytes": 11785,
+      "sha256": "36b41b66c6d65a5fb2ba5cd8fb84a530fdc7b2b676a55be44f16bc244dda8269",
+      "role": "preserve"
+    },
+    "word/media/image5.png": {
+      "bytes": 856,
+      "sha256": "cda0c9bf750b3788cdd0bff2496224ba54c69e2f343f772260a90ce59b0c6748",
+      "role": "preserve"
+    },
+    "word/media/image3.jpg": {
+      "bytes": 353495,
+      "sha256": "4e138eac439586722951ca80391ee65ba758529fb2483f3a5ab5f4c26bce3c8f",
+      "role": "preserve"
+    },
+    "word/media/image16.png": {
+      "bytes": 1542645,
+      "sha256": "1c3a3a1945e62efb4cdbfd16aa2d4bc46c7527b6dcf18a82473d040f68ebdb6c",
+      "role": "preserve"
+    },
+    "word/media/image21.png": {
+      "bytes": 1580406,
+      "sha256": "d0244e751a2303a98206dde24a807025fd04252e4afa755672b0a3465cd51352",
+      "role": "preserve"
+    },
+    "word/media/image14.png": {
+      "bytes": 2288,
+      "sha256": "5dc18cefb2076af224607b1e611459a3e94695b9ada5c67dd51790cd0fdda772",
+      "role": "preserve"
+    },
+    "word/media/image9.png": {
+      "bytes": 3067,
+      "sha256": "34e712c37c3d72f801a6f6e81091b1e0cf2c66f68af1beee79203c0f1983ea69",
+      "role": "preserve"
+    },
+    "word/media/image10.png": {
+      "bytes": 586893,
+      "sha256": "2c485113a21295cacc695009be194de0e16962cc69594f18098b20a779095265",
+      "role": "preserve"
+    },
+    "word/media/image7.png": {
+      "bytes": 2552,
+      "sha256": "96b592c6915d5141b02252caaf4b247f27fc1727d81dc98183dfc13955ec2767",
+      "role": "preserve"
+    },
+    "word/media/image12.png": {
+      "bytes": 1544425,
+      "sha256": "326ef3bd336308c0c6e2f15ecdba770df7b6b05cd3347a4b3f0fba772d74b7eb",
+      "role": "preserve"
+    },
+    "[Content_Types].xml": {
+      "bytes": 1273,
+      "sha256": "7fdb267dcaaacb710d3cdefe2d5ff373d9b4dceac93157772802ec6b175c38a5",
+      "role": "preserve"
+    }
+  },
+  "body_children": [
+    {
+      "index": 0,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 1,
+      "tag": "tbl",
+      "text": "МИНОБРНАУКИ РОССИИФедеральное государственное бюджетное образовательное учреждениевысшего образования«МИРЭА – Российский технологический университет»РТУ МИРЭА"
+    },
+    {
+      "index": 2,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "tag": "p",
+      "text": "Институт искусственного интеллекта"
+    },
+    {
+      "index": 4,
+      "tag": "p",
+      "text": "Кафедра системной инженерии"
+    },
+    {
+      "index": 5,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 8,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "tag": "p",
+      "text": "Отчёт по лабораторной работе № 1.2 «Обработка и представление результатов однократных измерений при наличии систематической погрешности»"
+    },
+    {
+      "index": 11,
+      "tag": "p",
+      "text": "по дисциплине «Измерения в телекоммуникационных системах»"
+    },
+    {
+      "index": 12,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 14,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "tag": "tbl",
+      "text": "Выполнил студент группы КТСО-13-24Р.Л. ШакировПроверилЮ.И. Жданова"
+    },
+    {
+      "index": 17,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 22,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "tag": "p",
+      "text": "Москва 2026"
+    },
+    {
+      "index": 24,
+      "tag": "p",
+      "text": "Теоретическая часть"
+    },
+    {
+      "index": 25,
+      "tag": "p",
+      "text": "Термины и аббревиатуры: "
+    },
+    {
+      "index": 26,
+      "tag": "p",
+      "text": "ИМ - измерительный механизм"
+    },
+    {
+      "index": 27,
+      "tag": "p",
+      "text": "ЭДС - электродвижущая сила"
+    },
+    {
+      "index": 28,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "tag": "p",
+      "text": "Теория:"
+    },
+    {
+      "index": 31,
+      "tag": "p",
+      "text": "Для определение методической составляющей погрешности представим источник измеряемого напряжения в виде двухполюсника, к которому подключен вольтметр, имеющий в"
+    },
+    {
+      "index": 32,
+      "tag": "p",
+      "text": "Пусть U0 - ЭДС, Rвн - внутреннее сопротивление, значит Ux - напряжение на зажимах вольтметра измеряется как: "
+    },
+    {
+      "index": 33,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 34,
+      "tag": "p",
+      "text": "Схема представленного выше двухполюсника: "
+    },
+    {
+      "index": 35,
+      "tag": "p",
+      "text": "Из значения Ux и U0 находим значение абсолютной методической погрешности:"
+    },
+    {
+      "index": 36,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "tag": "p",
+      "text": "Помимо этого определим модуль значений относительной методической погрешности : "
+    },
+    {
+      "index": 38,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 39,
+      "tag": "p",
+      "text": "Зачастую Rвн<<Rвх, где Rвх - входное сопротивление."
+    },
+    {
+      "index": 40,
+      "tag": "p",
+      "text": "Методическая погрешность представляется как систематическая (в рамках лабораторной). Представим ее как "
+    },
+    {
+      "index": 41,
+      "tag": "p",
+      "text": "Найдем границы абсолютной погрешности как: "
+    },
+    {
+      "index": 42,
+      "tag": "p",
+      "text": "Где  - значение неисключенного остатка абсолютной методической составляющей погрешности, а  - значение допускаемого предела абсолютной инструментальной погрешно"
+    },
+    {
+      "index": 43,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "tag": "p",
+      "text": "В работе ЭДС лежит в пределах от 10 до 30 В, я представлял как дискретное множество {10;30}. Для измерения используются аналоговые и цифровые инструменты (как о"
+    },
+    {
+      "index": 45,
+      "tag": "p",
+      "text": "Магнитоэлектрические вольтметры имеют линейную шкалу и характеризуются высокой точностью и чувствительностью. Входное сопротивление варьируется от 10 до 100кОм "
+    },
+    {
+      "index": 46,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "tag": "p",
+      "text": "Угол отклонения стрелки определяется как  для вольтметра и  для амперметра. Где S - чувствительность ИМ. I - значение тока. В ходе лабораторной работы не примен"
+    },
+    {
+      "index": 48,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 49,
+      "tag": "p",
+      "text": "Схема лабораторного стенда: "
+    },
+    {
+      "index": 50,
+      "tag": "p",
+      "text": "Uиспр = U0+П - исправленное значение прибора."
+    },
+    {
+      "index": 51,
+      "tag": "p",
+      "text": "ОТВЕТИТЬ НА КОНТРОЛЬНЫЕ ВОПРОСЫ: "
+    },
+    {
+      "index": 52,
+      "tag": "p",
+      "text": "Что такое систематическая погрешность измерений? Дайте классификацию систематических погрешностей "
+    },
+    {
+      "index": 53,
+      "tag": "p",
+      "text": "Что такое методическая погрешность измерений? Всегда ли она оказывает влияние на результаты измерений? Когда ее влиянием можно пренебречь?"
+    },
+    {
+      "index": 54,
+      "tag": "p",
+      "text": "Что такое инструментальная погрешность измерений? Всегда ли она оказывает влияние на результаты измерений? Когда ее влиянием можно пренебречь?"
+    },
+    {
+      "index": 55,
+      "tag": "p",
+      "text": "Как оценить методическую составляющую погрешности?"
+    },
+    {
+      "index": 56,
+      "tag": "p",
+      "text": "Что такое поправка к показаниям прибора? Как ее вычислить, как и когда она вносится?"
+    },
+    {
+      "index": 57,
+      "tag": "p",
+      "text": "Как оценить инструментальную составляющую погрешности?"
+    },
+    {
+      "index": 58,
+      "tag": "p",
+      "text": "Можно ли устранить инструментальную погрешность. вычисленную по классу точности прибора, введением поправки?"
+    },
+    {
+      "index": 59,
+      "tag": "p",
+      "text": "В каком случае инструментальная погрешность может быть исключена введением поправки?"
+    },
+    {
+      "index": 60,
+      "tag": "p",
+      "text": "Как вычислить погрешность измерений, если на результаты одновременно влияют инструментальная и методическая составляющие точности?"
+    },
+    {
+      "index": 61,
+      "tag": "p",
+      "text": "Что следует сделать для того, чтобы влияние методической погрешности на результат измерения было минимальным?"
+    },
+    {
+      "index": 62,
+      "tag": "p",
+      "text": "Таблица и расчеты"
+    },
+    {
+      "index": 63,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 64,
+      "tag": "tbl",
+      "text": "Таблица 1.2.1.Измерение постоянного напряжения магнитоэлектрическим вольтметром в диапазоне до 30 ВВольтметр:  кл. точности, используемый диапазон измерения; Ма"
+    },
+    {
+      "index": 65,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 66,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 67,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 68,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 69,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 70,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 71,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 73,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 74,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 75,
+      "tag": "tbl",
+      "text": "Таблица 1.2.1.Измерение постоянного напряжения магнитоэлектрическим вольтметром в диапазоне до 15 ВВольтметр:  кл. точности, используемый диапазон измерения; Ма"
+    },
+    {
+      "index": 76,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 77,
+      "tag": "p",
+      "text": "Показатели результата равны исправленным показаниям вольтметра (для аналоговых)"
+    },
+    {
+      "index": 78,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 79,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 80,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 81,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 82,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 83,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 84,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "tag": "tbl",
+      "text": "Таблица 1.2.2.Измерение постоянного напряжения цифровым вольтметром в диапазоне до 30 ВВольтметр: кл. точности, используемый диапазон измерения; Магазин сопроти"
+    },
+    {
+      "index": 86,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 87,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 88,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 89,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 90,
+      "tag": "tbl",
+      "text": "Таблица 1.2.2.Измерение постоянного напряжения цифровым вольтметром в диапазоне до 15 ВВольтметр: кл. точности, используемый диапазон измерения; Магазин сопроти"
+    },
+    {
+      "index": 91,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 92,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 93,
+      "tag": "p",
+      "text": "Результаты измерения равны показаниям вольтметра (в случае цифрового считывания)"
+    },
+    {
+      "index": 94,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 95,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 96,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 97,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 98,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 99,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 100,
+      "tag": "p",
+      "text": "Расчет:"
+    },
+    {
+      "index": 101,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 102,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 103,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 104,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 105,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 106,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 107,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 108,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 109,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 110,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 111,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 112,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 113,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 114,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 115,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 116,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 117,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 118,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 119,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 120,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 121,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 122,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 123,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 124,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 125,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 126,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 127,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 128,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 129,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 130,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 131,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 132,
+      "tag": "p",
+      "text": "Вывод"
+    },
+    {
+      "index": 133,
+      "tag": "p",
+      "text": "По итогам работы с аналоговым и цифровым вольтметром с классом точности 0,5 целесообразно использовать цифровой вольтметр, так как при измерении значений аналог"
+    },
+    {
+      "index": 134,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 135,
+      "tag": "p",
+      "text": ""
+    },
+    {
+      "index": 136,
+      "tag": "sectPr",
+      "text": ""
+    }
+  ],
+  "fields": [],
+  "content_controls": 0,
+  "sections": [
+    "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:sl=\"http://schemas.openxmlformats.org/schemaLibrary/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:lc=\"http://schemas.openxmlformats.org/drawingml/2006/lockedCanvas\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns=\"http://schemas.microsoft.com/office/tasks/2019/documenttasks\" xmlns:cr=\"http://schemas.microsoft.com/office/comments/2020/reactions\"><w:pgSz w:h=\"16838\" w:w=\"11906\" w:orient=\"portrait\"/><w:pgMar w:bottom=\"1134\" w:top=\"1134\" w:left=\"1701\" w:right=\"850\" w:header=\"708\" w:footer=\"708\"/><w:pgNumType w:start=\"1\"/></w:sectPr>"
+  ]
+}
