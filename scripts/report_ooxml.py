@@ -22,7 +22,8 @@ def w(tag, **attrs):
 
 
 class Report:
-    def __init__(self, reference):
+    def __init__(self, reference, *, lab_number='1.3', lab_title=None,
+                 media_prefix='lab13'):
         self.reference = Path(reference)
         assert sha256(self.reference.read_bytes()).hexdigest() == REFERENCE_HASH
         with ZipFile(self.reference) as z:
@@ -35,10 +36,12 @@ class Report:
         self.section = deepcopy(self.body.find('w:sectPr', NS))
         self.relations = E.fromstring(self.parts['word/_rels/document.xml.rels'])
         self.new_images = 0
+        self.media_prefix = media_prefix
         text_nodes = self.body[10].findall('.//w:t', NS)
         assert len(text_nodes) == 5
-        text_nodes[1].text = '1.3'
-        text_nodes[3].text = ('Стандартная обработка результатов прямых измерений '
+        text_nodes[1].text = lab_number
+        text_nodes[3].text = (lab_title or
+                              'Стандартная обработка результатов прямых измерений '
                               'с многократными наблюдениями')
         for child in list(self.body)[24:]:
             self.body.remove(child)
@@ -118,8 +121,8 @@ class Report:
         path = Path(path)
         self.new_images += 1
         num = self.new_images
-        name = f'lab13-{num}.png'
-        rid = f'rIdLab13Image{num}'
+        name = f'{self.media_prefix}-{num}.png'
+        rid = f'rId{self.media_prefix.title().replace("-", "")}Image{num}'
         self.parts['word/media/'+name] = path.read_bytes()
         rel = E.SubElement(self.relations, '{http://schemas.openxmlformats.org/package/2006/relationships}Relationship')
         rel.set('Id', rid)

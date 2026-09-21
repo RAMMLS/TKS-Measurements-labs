@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "date": "2026-09-21",
+  "destination": {
+    "name": "Лаба2",
+    "url": "https://drive.google.com/drive/folders/19ul6eKFGvp0cZEv6PuTl8St6NqRbFIYK",
+    "account": "robertr.shakirov@bk.ru"
+  },
+  "files": [
+    {
+      "name": "Лаба 3 Шакиров.docx",
+      "drive_size": "9,4 МБ"
+    },
+    {
+      "name": "Лаба 3 Шакиров.pdf",
+      "drive_size": "688 КБ"
+    },
+    {
+      "name": "Лабораторный журнал 1.5.xls",
+      "drive_size": "34 КБ"
+    },
+    {
+      "name": "Лабораторный журнал 1.5.xlsx",
+      "drive_size": "20 КБ"
+    }
+  ],
+  "evidence": "Google Drive UI displayed «Загружены 4 файла» and listed all four names with sizes."
+}

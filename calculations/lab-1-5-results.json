@@ -1,0 +1,285 @@
+[
+  {
+    "number": 1,
+    "initial_n": 18,
+    "source_output_mv": 10.7,
+    "final_mean_mv": 10.6646,
+    "final_sd_mv": 0.4884,
+    "student_df": 13,
+    "student_t": 2.1603,
+    "random_bound_mv": 0.282,
+    "instrument_bound_mv": 0.0432,
+    "ratio": 0.1531,
+    "total_bound_mv": 0.2853,
+    "normality": {
+      "g1": 0.272,
+      "sigma_g1": 0.5804,
+      "g2": -0.8528,
+      "sigma_g2": 0.7711
+    },
+    "outlier_steps": [
+      {
+        "side": "максимум",
+        "mean": 10.1353,
+        "sd": 1.0434,
+        "statistic": 1.5477,
+        "critical": 2.404,
+        "excluded": "нет"
+      },
+      {
+        "side": "минимум",
+        "mean": 10.4204,
+        "sd": 0.7156,
+        "statistic": 4.9159,
+        "critical": 2.404,
+        "excluded": "№ 17"
+      },
+      {
+        "side": "минимум, повтор",
+        "mean": 10.6038,
+        "sd": 0.5262,
+        "statistic": 2.7321,
+        "critical": 2.354,
+        "excluded": "№ 7"
+      },
+      {
+        "side": "минимум, контроль",
+        "mean": 10.6646,
+        "sd": 0.4884,
+        "statistic": 1.8668,
+        "critical": 2.493,
+        "excluded": "нет"
+      }
+    ],
+    "directory": "measurements/lab-1-5/series-01",
+    "mass_file": "measurements/lab-1-5/series-01/mass.dat",
+    "final_n": 14,
+    "removed_count": 4,
+    "observations": [
+      10.29,
+      11.05,
+      10.51,
+      9.78,
+      11.75,
+      10.84,
+      10.33,
+      10.17,
+      10.82,
+      11.16,
+      10.64,
+      10.97,
+      10.56,
+      10.44
+    ],
+    "result_full": "(10,6646 ± 0,2853) мВ",
+    "result_rounded": "(10,66 ± 0,29) мВ",
+    "relative_percent": 2.6752058211278436,
+    "hash_sha256": "659030865dc396ecc30dfba78493d6f95bc5dc8f35f378212015005262a1155f",
+    "independent": {
+      "n": 14,
+      "mean_from_rounded_export": 10.665,
+      "sd_from_rounded_export": 0.4871857961804718,
+      "student_t": 2.1603,
+      "random_bound_from_rounded_export": 0.28128376457153687,
+      "instrument_formula_value": 0.04319938,
+      "total_from_display_components": 0.28528974744985136,
+      "moments_from_rounded_export": {
+        "g1": 0.35335765831875304,
+        "g2": -0.22686353927143132,
+        "sigma_g1": 0.5530663187549721,
+        "sigma_g2": 0.9013884539760061,
+        "passes": true
+      }
+    }
+  },
+  {
+    "number": 2,
+    "initial_n": 21,
+    "source_output_mv": 15.5,
+    "final_mean_mv": 15.5072,
+    "final_sd_mv": 0.0402,
+    "student_df": 18,
+    "student_t": 2.1009,
+    "random_bound_mv": 0.0188,
+    "instrument_bound_mv": 0.0447,
+    "ratio": 2.3777,
+    "total_bound_mv": 0.0485,
+    "normality": {
+      "g1": 0.0597,
+      "sigma_g1": 0.5365,
+      "g2": -1.135,
+      "sigma_g2": 0.7555
+    },
+    "outlier_steps": [
+      {
+        "side": "максимум",
+        "mean": 15.5115,
+        "sd": 0.0425,
+        "statistic": 5.6274,
+        "critical": 2.664,
+        "excluded": "№ 16"
+      },
+      {
+        "side": "максимум, повтор",
+        "mean": 15.5034,
+        "sd": 0.0362,
+        "statistic": 2.0012,
+        "critical": 2.6,
+        "excluded": "нет"
+      },
+      {
+        "side": "минимум",
+        "mean": 15.511,
+        "sd": 0.0363,
+        "statistic": 1.9733,
+        "critical": 2.6,
+        "excluded": "нет"
+      }
+    ],
+    "directory": "measurements/lab-1-5/series-02",
+    "mass_file": "measurements/lab-1-5/series-02/mass.dat",
+    "final_n": 19,
+    "removed_count": 2,
+    "observations": [
+      15.58,
+      15.51,
+      15.56,
+      15.48,
+      15.52,
+      15.57,
+      15.51,
+      15.44,
+      15.56,
+      15.48,
+      15.48,
+      15.52,
+      15.52,
+      15.47,
+      15.44,
+      15.49,
+      15.51,
+      15.53,
+      15.49
+    ],
+    "result_full": "(15,5072 ± 0,0485) мВ",
+    "result_rounded": "(15,507 ± 0,049) мВ",
+    "relative_percent": 0.3127579446966571,
+    "hash_sha256": "ee52461f07ec70eff92fb487fd658163f596861616038a7d7cdf7d14a87f8cfd",
+    "independent": {
+      "n": 19,
+      "mean_from_rounded_export": 15.50842105263158,
+      "sd_from_rounded_export": 0.04017505554096103,
+      "student_t": 2.1009,
+      "random_bound_from_rounded_export": 0.01936355379632752,
+      "instrument_formula_value": 0.044652159999999996,
+      "total_from_display_components": 0.048492576751498775,
+      "moments_from_rounded_export": {
+        "g1": 0.08984527021407832,
+        "g2": -0.9139290932035875,
+        "sigma_g1": 0.4954336943068623,
+        "sigma_g2": 0.8514857945740444,
+        "passes": true
+      }
+    }
+  },
+  {
+    "number": 3,
+    "initial_n": 24,
+    "source_output_mv": 20.0,
+    "final_mean_mv": 20.0268,
+    "final_sd_mv": 0.0301,
+    "student_df": 20,
+    "student_t": 2.0859,
+    "random_bound_mv": 0.0136,
+    "instrument_bound_mv": 0.046,
+    "ratio": 3.3824,
+    "total_bound_mv": 0.048,
+    "normality": {
+      "g1": -0.0807,
+      "sigma_g1": 0.5014,
+      "g2": -1.0181,
+      "sigma_g2": 0.7374
+    },
+    "outlier_steps": [
+      {
+        "side": "максимум",
+        "mean": 20.0249,
+        "sd": 0.0379,
+        "statistic": 4.5009,
+        "critical": 2.701,
+        "excluded": "№ 1"
+      },
+      {
+        "side": "максимум, повтор",
+        "mean": 20.0195,
+        "sd": 0.035,
+        "statistic": 1.7011,
+        "critical": 2.664,
+        "excluded": "нет"
+      },
+      {
+        "side": "минимум",
+        "mean": 20.0268,
+        "sd": 0.0298,
+        "statistic": 3.4317,
+        "critical": 2.664,
+        "excluded": "№ 6"
+      },
+      {
+        "side": "минимум, повтор",
+        "mean": 20.0299,
+        "sd": 0.0271,
+        "statistic": 2.3515,
+        "critical": 2.664,
+        "excluded": "нет"
+      }
+    ],
+    "directory": "measurements/lab-1-5/series-03",
+    "mass_file": "measurements/lab-1-5/series-03/mass.dat",
+    "final_n": 21,
+    "removed_count": 3,
+    "observations": [
+      20.0,
+      19.99,
+      20.03,
+      20.04,
+      20.05,
+      20.01,
+      20.02,
+      20.04,
+      19.99,
+      20.04,
+      19.97,
+      20.08,
+      20.02,
+      20.06,
+      20.03,
+      20.07,
+      20.07,
+      20.02,
+      20.02,
+      20.02,
+      19.98
+    ],
+    "result_full": "(20,0268 ± 0,0480) мВ",
+    "result_rounded": "(20,027 ± 0,048) мВ",
+    "relative_percent": 0.23967883036730778,
+    "hash_sha256": "b629158f6c950e8a89238c66d844d6720fe2b061a74b3969dd16e81801a39213",
+    "independent": {
+      "n": 21,
+      "mean_from_rounded_export": 20.026190476190475,
+      "sd_from_rounded_export": 0.03007926037591196,
+      "student_t": 2.0859,
+      "random_bound_from_rounded_export": 0.013691498710469065,
+      "instrument_formula_value": 0.04600804,
+      "total_from_display_components": 0.047968322880834594,
+      "moments_from_rounded_export": {
+        "g1": -0.017561114156911865,
+        "g2": -0.9065731999170912,
+        "sigma_g1": 0.4767312946227962,
+        "sigma_g2": 0.831009580616808,
+        "passes": true
+      }
+    }
+  }
+]

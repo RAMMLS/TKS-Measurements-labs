@@ -1,0 +1,56 @@
+[
+  {
+    "series": 1,
+    "cell": "B24",
+    "actual": 14,
+    "expected": 14
+  },
+  {
+    "series": 1,
+    "cell": "B31",
+    "actual": 0.15319148936170215,
+    "expected": 0.1531
+  },
+  {
+    "series": 1,
+    "cell": "B32",
+    "actual": 0.2852897474498514,
+    "expected": 0.2853
+  },
+  {
+    "series": 2,
+    "cell": "B24",
+    "actual": 19,
+    "expected": 19
+  },
+  {
+    "series": 2,
+    "cell": "B31",
+    "actual": 2.3776595744680846,
+    "expected": 2.3777
+  },
+  {
+    "series": 2,
+    "cell": "B32",
+    "actual": 0.048492576751498775,
+    "expected": 0.0485
+  },
+  {
+    "series": 3,
+    "cell": "B24",
+    "actual": 21,
+    "expected": 21
+  },
+  {
+    "series": 3,
+    "cell": "B31",
+    "actual": 3.3823529411764706,
+    "expected": 3.3824
+  },
+  {
+    "series": 3,
+    "cell": "B32",
+    "actual": 0.047968322880834594,
+    "expected": 0.048
+  }
+]
