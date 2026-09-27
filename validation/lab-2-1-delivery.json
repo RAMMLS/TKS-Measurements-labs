@@ -1,0 +1,28 @@
+{
+  "status": "DELIVERED",
+  "date": "2026-09-27",
+  "destination": {
+    "name": "Лаба2",
+    "url": "https://drive.google.com/drive/folders/19ul6eKFGvp0cZEv6PuTl8St6NqRbFIYK"
+  },
+  "account": "robertr.shakirov@bk.ru",
+  "ui_confirmation": "Загружены 4 файла",
+  "files": {
+    "Лаба 4 Шакиров.docx": {
+      "bytes": 9550907,
+      "sha256": "8390a55ea2cde5d4ebfaef9a1a362e147b8bb7ca0d0233f07570e3abd8751854"
+    },
+    "Лаба 4 Шакиров.pdf": {
+      "bytes": 689617,
+      "sha256": "40cc916dbf65030200a2bb0d0880f5af4dce52652604f94d1e4f8f2dbd5fec3a"
+    },
+    "Лабораторный журнал 2.1.xlsx": {
+      "bytes": 49154,
+      "sha256": "c80a54d52e050bcd3685b728ea34ba7e5b59171970dc43b1ed27800576ed556e"
+    },
+    "Лабораторный журнал 2.1.xls": {
+      "bytes": 93184,
+      "sha256": "8515574f06c879e07f517ba390e61a32539b661522b019fd15d55104c7dbb09b"
+    }
+  }
+}

@@ -40,7 +40,13 @@ wine reg add 'HKLM\Software\National Instruments\LabVIEW Run-Time\7.1' \
     /v Path /t REG_SZ /d 'C:\Program Files\National Instruments\Shared\LabVIEW Run-Time\7.1\' /f
 wine reg add 'HKLM\Software\National Instruments\Common\Installer' /v NISHAREDDIR /t REG_SZ /d 'C:\Program Files\National Instruments\Shared\' /f
 export WINEPATH='C:\Program Files\National Instruments\Shared\LabVIEW Run-Time\7.1;C:\Program Files\National Instruments\Shared\MKL'
-echo 'Launching LR1_3.exe in full x86 guest' >/dev/console
+STAND_EXE="$(sed -n 's/.* stand=\([^ ]*\).*/\1/p' /proc/cmdline)"
+STAND_EXE="${STAND_EXE:-LR1_3.exe}"
+case "$STAND_EXE" in
+    LR*.exe) ;;
+    *) echo "Unsupported stand executable: $STAND_EXE" >/dev/console; exit 2 ;;
+esac
+echo "Launching $STAND_EXE in full x86 guest" >/dev/console
 cd "$WINEPREFIX/drive_c/Lab/EXE"
-wine LR1_3.exe >/state/lr1_3.log 2>&1 &
+wine "$STAND_EXE" >"/state/${STAND_EXE%.exe}.log" 2>&1 &
 while true; do sleep 60; done

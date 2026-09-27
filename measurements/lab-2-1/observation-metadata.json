@@ -1,0 +1,19 @@
+{
+  "lab": "2.1",
+  "observed_at": "2026-09-27T13:07:31+03:00",
+  "stand": "stand/Жданова/Lab/EXE/LR2_1.exe",
+  "stand_sha256": "2c81c282941c8983d5fc593c0c65e9b390e4b7cf983ccceb769e071c87f30ca8",
+  "journal_template": "stand/Жданова/Lab/XLS/LR2_1.xls",
+  "journal_template_sha256": "53c3d358bc0ed3dbd563c8e62e529188b4eae459c99f2cc3478a0cbb79000229",
+  "manual_points": 9,
+  "automatic_points_per_direction": 200,
+  "automatic_range_V": 2.0,
+  "automatic_step_V": 0.01,
+  "extraction": {
+    "source": "live memory of unmodified LR2_1.exe after completed automatic sweep",
+    "mapping": "032c0000-032f5000",
+    "offset_hex": "0x338",
+    "layout": "200 U_up, 200 Y_up, 200 U_down, 200 Y_down; IEEE-754 little-endian float64"
+  },
+  "note": "The stand Save control did not create A:\\mass1.dat under Wine; values were preserved directly from the completed original-process measurement array before shutdown."
+}
