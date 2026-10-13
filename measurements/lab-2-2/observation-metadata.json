@@ -1,0 +1,30 @@
+{
+  "laboratory_work": "2.2",
+  "title": "Определение погрешности электронного вольтметра методом сличения",
+  "date": "2026-10-13",
+  "source_stand": "stand/Жданова/Lab/EXE/LR2_2.exe",
+  "stand_sha256": "ca3eade046f650b3d9435e20151a74e19abb5a3d22d62617d440864344872fcf",
+  "template": "stand/Жданова/Lab/XLS/LR2_2.xls",
+  "template_sha256": "2d5b8fbe5f994158a6c7976dde1c65952ee17ceba79852b1285d8f29b5df1c70",
+  "execution": "Original 32-bit LabVIEW 7.1 stand under Wine 8 in an i386 QEMU VM",
+  "excel_automation": "Local COM compatibility shim only; measurement logic and executable were not modified",
+  "regimes": [
+    {
+      "frequency_Hz": 50,
+      "working_range_V": 10,
+      "reference_range_V": [3, 15],
+      "points": 10,
+      "directions": ["ascending", "descending"]
+    },
+    {
+      "frequency_Hz": 400,
+      "working_range_V": 3,
+      "reference_range_V": 15,
+      "points": 10,
+      "directions": ["ascending", "descending"],
+      "note": "The 3 V reference range was used through 2.7 V; the 15 V range was used only at the 3.0 V full-scale point to avoid overrange."
+    }
+  ],
+  "evidence": "measurements/lab-2-2/evidence/*.jpg",
+  "provenance": "Readings were transcribed from the reference voltmeter's numeric window after stopping the working pointer at each numbered division and preserving approach direction."
+}
